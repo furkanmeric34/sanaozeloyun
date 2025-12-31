@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    overflow: hidden; /* Mobil kaydırma çubuklarını engeller */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fce4ec; 
+    height: 100vh; /* Ekranın %100'ünü kaplar */
+    font-family: sans-serif;
+    position: relative;
+    -webkit-tap-highlight-color: transparent; 
+}
+
+/* Oyun tuvali (Başlangıç Ayarı) */
+#oyunTuvali {
+    display: block; 
+    background-color: #fff;
+    border: 5px solid #ff69b4;
+    z-index: 10; 
+    max-width: 100vw; 
+    max-height: 100vh;
+}
+
+/* ANIMASYON SIRASINDA TUVALİ TAM EKRAN YAPAN SINIF */
+.tam-ekran-animasyon {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw !important;
+    height: 100vh !important;
+    background-color: transparent !important;
+    border: none !important;
+    z-index: 1500; 
+}
+
+/* Kesin Gizleme Kuralı */
+.sakli {
+    display: none !important; 
+}
+
+/* Mesaj Kutusu Stilleri */
+#mesajKutusu {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #fff0f5;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    max-width: 90%; 
+    width: 300px;
+    z-index: 1000;
+}
+
+/* Final Ekranı Stilleri */
+#finalEkrani {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(255, 235, 238, 0.9);
+    
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center; 
+    z-index: 2000; 
+}
+
+#finalEkrani h1 {
+    color: #ff4081;
+    font-size: 1.5em; 
+    text-align: center;
+    padding: 0 10px;
+}
+
+#finalVideo {
+    max-width: 95%; 
+    max-height: 70vh; 
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    margin: 20px 0;
+}
